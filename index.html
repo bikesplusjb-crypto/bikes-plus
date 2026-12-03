@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Bikes Plus — Treasure Coast Bicycle Shop & Mobile Repair</title>
-<meta name="description" content="Bikes Plus in Jensen Beach — sales, service, accessories, and mobile bike repair on the Treasure Coast. Electric bikes, repairs, and expert tuning."/>
+<meta name="description" content="Bikes Plus in Jensen Beach — sales, service, accessories, and mobile bike repair on the Treasure Coast. Electric bikes, repairs, expert tuning, and eRideID bike passports with stolen-bike protection."/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -102,6 +102,28 @@
   .strip p{color:#dff0e3;max-width:46ch;font-size:1rem}
   .strip .btn-primary{background:#fff;color:var(--leaf-deep)}
   .strip .btn-primary:hover{background:var(--paper)}
+
+  /* eRideID BIKE PASSPORT */
+  .eride{background:var(--ink);color:var(--paper);border-radius:14px;padding:44px 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;margin-top:22px}
+  @media(max-width:860px){.eride{grid-template-columns:1fr;padding:34px 24px}}
+  .eride .section-eyebrow{color:#9fd3ab}
+  .eride h2{font-family:var(--disp);font-weight:800;font-size:clamp(1.9rem,4.5vw,2.8rem);letter-spacing:.04em;text-transform:uppercase;line-height:1;margin-bottom:12px}
+  .eride p.lead{color:#d7e0d8;font-size:1.02rem;margin-bottom:18px;max-width:52ch}
+  .eride ul{list-style:none;display:grid;gap:10px;margin-bottom:22px}
+  .eride li{padding-left:26px;position:relative;color:#d7e0d8;font-size:.95rem}
+  .eride li b{color:#fff}
+  .eride li::before{content:'✓';position:absolute;left:0;color:#9fd3ab;font-weight:800}
+  .eride .powered{font-size:.8rem;color:#9aa89c}
+  .eride .powered a{color:#9fd3ab}
+  .check-card{background:var(--paper);color:var(--ink);border-radius:12px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+  .check-card h3{font-family:var(--disp);font-weight:800;font-size:1.35rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:4px}
+  .check-card .sub{font-size:.88rem;color:var(--muted);margin-bottom:14px}
+  .check-card form{display:flex;flex-direction:column;gap:10px}
+  .check-card input{font:inherit;font-size:1rem;padding:12px 13px;border:1.5px solid var(--line);border-radius:8px;background:#fff}
+  .check-card input::placeholder{color:#9aa49d}
+  .check-card button{font:inherit;font-weight:700;font-size:.95rem;background:var(--citrus);color:#fff;border:0;border-radius:7px;padding:13px;cursor:pointer}
+  .check-card button:hover{background:#e85a1f}
+  .check-card .fine{font-size:.76rem;color:var(--muted);margin-top:10px;line-height:1.5}
 
   /* HOURS + CONTACT */
   .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -222,6 +244,34 @@
     </div>
   </section>
 
+  <!-- eRideID BIKE PASSPORT -->
+  <section class="wrap" id="eride">
+    <div class="eride">
+      <div>
+        <div class="section-eyebrow">Bike passport · Theft protection</div>
+        <h2>Every bike we service gets an <span style="text-transform:none">eRideID</span></h2>
+        <p class="lead">We put a QR sticker on your bike that keeps its full service record with us, and helps get it back if it's ever stolen.</p>
+        <ul>
+          <li><b>Service history in one scan.</b> Bring it in and we know exactly what was done, when, and what parts went on.</li>
+          <li><b>Stolen? Call us.</b> We mark it stolen, and anyone who scans the sticker sees a red <b>REPORTED STOLEN</b> warning.</li>
+          <li><b>Every eRideID shop is a lookout.</b> If your bike turns up at another shop, they're alerted and told to call us.</li>
+          <li><b>Your details stay private.</b> The sticker never shows your name, phone or address.</li>
+          <li><b>Free</b> with any service. Ask for a hidden backup sticker too.</li>
+        </ul>
+        <div class="powered">Powered by <a href="https://erideid.com" target="_blank" rel="noopener">eRideID</a></div>
+      </div>
+      <div class="check-card">
+        <h3>Buying a used bike?</h3>
+        <div class="sub">Check it before you hand over any money.</div>
+        <form action="https://erideid.com/check/" method="get" target="_blank">
+          <input name="q" aria-label="Sticker code or serial number" placeholder="Serial number or EBP- sticker code" maxlength="60" required>
+          <button type="submit">Check if it's stolen</button>
+        </form>
+        <p class="fine">Free, no account needed. The serial number is usually stamped under the frame where the pedals attach.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- HOURS + CONTACT -->
   <section class="section" id="hours">
     <div class="wrap">
@@ -264,6 +314,7 @@
           <a href="contact.html">879 NE Jensen Beach Blvd</a>
           <a href="#hours">Hours</a>
           <a href="giftcard.html">Gift Cards</a>
+          <a href="https://erideid.com/check/" target="_blank" rel="noopener">Stolen bike check</a>
         </div>
       </div>
       <div class="foot-bottom">© 2026 Bikes Plus · Jensen Beach, Florida · Built by Switchback Web Co.</div>
