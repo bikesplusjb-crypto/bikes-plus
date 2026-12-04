@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Bike Theft Protection Kit — Bikes Plus | Shipped anywhere in the US</title>
-<meta name="description" content="Protect any bike or e-bike with an eRideID Theft Protection Kit from Bikes Plus: QR stickers, wallet card and stolen-bike reporting. $24.95 a year, shipped anywhere in the US. Makes a great gift."/>
+<meta name="description" content="Protect any bike or e-bike with an eRideID Theft Protection Kit from Bikes Plus: QR stickers, wallet card and stolen-bike reporting. $24.95 for 2 years, shipped anywhere in the US. Makes a great gift."/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -94,19 +94,13 @@
     <h1 class="big">Bike Theft Protection Kit</h1>
     <p class="lead">Protect any bike or e-bike, even if you're not near Jensen Beach. We register the bike with <b>eRideID</b>, print its stickers and wallet card, and mail the kit to you (or to the rider, if it's a gift). If the bike is ever stolen, one call to us and it's flagged.</p>
 
-    <div class="plans">
-      <div class="plan">
-        <h2>1 year</h2>
-        <div class="price">$24.95</div>
-        <div class="small">Plus shipping. One bike.</div>
-        <a class="btn alt buy" data-plan="1" href="tel:7726925505">Buy the 1-year kit</a>
-      </div>
+    <div class="plans" style="grid-template-columns:minmax(260px,420px)">
       <div class="plan best">
-        <span class="tag">Best value · save $20</span>
-        <h2>2 years</h2>
-        <div class="price">$29.95</div>
-        <div class="small">Plus shipping. One bike.</div>
-        <a class="btn buy" data-plan="2" href="tel:7726925505">Buy the 2-year kit</a>
+        <span class="tag">2 full years of protection</span>
+        <h2>Theft Protection Kit</h2>
+        <div class="price">$24.95</div>
+        <div class="small">2 years · one bike · plus shipping</div>
+        <a class="btn buy" data-plan="1" href="tel:7726925505">Buy the kit</a>
       </div>
     </div>
     <p class="small" id="ordernote">Secure checkout through Square. At checkout, tell us the bike's brand, model, colour, serial number (if you have it) and the rider's name.</p>
@@ -146,13 +140,13 @@
 
 <script>
   // Paste your Square checkout links here. Until then, the buttons call the shop.
-  var SQUARE_LINKS = { "1": "", "2": "" };
+  var SQUARE_LINKS = { "1": "" };
   document.querySelectorAll("a.buy").forEach(function (a) {
     var url = SQUARE_LINKS[a.getAttribute("data-plan")];
     if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
     else { a.textContent = a.textContent.replace("Buy", "Call to order"); }
   });
-  if (!SQUARE_LINKS["1"] && !SQUARE_LINKS["2"]) document.getElementById("ordernote").textContent = "Online checkout is coming soon. For now, call or text 772-692-5505 and we'll take your order over the phone.";
+  if (!SQUARE_LINKS["1"]) document.getElementById("ordernote").textContent = "Online checkout is coming soon. For now, call or text 772-692-5505 and we'll take your order over the phone.";
 </script>
 </body>
 </html>
