@@ -142,7 +142,7 @@
 
 <script>
   // Paste your Square checkout links here. Until then, the buttons call the shop.
-  var SQUARE_LINKS = { "1": "" };
+  var SQUARE_LINKS = { "1": "https://square.link/u/4XqQYDhl" };
   document.querySelectorAll("a.buy").forEach(function (a) {
     var url = SQUARE_LINKS[a.getAttribute("data-plan")];
     if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
